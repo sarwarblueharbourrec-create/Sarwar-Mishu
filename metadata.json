@@ -1,0 +1,7 @@
+{
+  "name": "Blue Harbour Attendance Soft",
+  "description": "A comprehensive bilingual (English/Bangla) Attendance Monitoring and Payroll Management system for professional HR operations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
